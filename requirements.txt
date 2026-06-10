@@ -1,0 +1,9 @@
+pandas>=2.0
+nltk>=3.8
+spacy>=3.7
+scikit-learn>=1.3
+sentence-transformers>=2.2
+bertopic>=0.16
+# GPU-Support (CUDA 12.8 für NVIDIA RTX-Serie):
+# pip install torch --index-url https://download.pytorch.org/whl/cu128
+# CPU-Fallback wird automatisch genutzt wenn keine CUDA-GPU verfügbar
