@@ -43,6 +43,12 @@ In `nlp_pipeline.py` oben anpassbar:
 | `N_TOPICS_LDA` | 8 | Anzahl LDA-Topics |
 | `TOP_WORDS` | 10 | Top-Wörter je Topic |
 
+**Laufzeit** (hardware-abhängig, voller Datensatz 66.687 Texte):
+- Mit NVIDIA GPU (CUDA): ~10 Minuten
+- Ohne GPU (CPU): ~25 Minuten
+
+Für einen schnellen Test empfiehlt sich `SAMPLE_SIZE = 10_000` (~3 Minuten auf CPU). Die dokumentierten Ergebnisse wurden mit `SAMPLE_SIZE = None` erzeugt.
+
 ## Struktur
 
 ```
